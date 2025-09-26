@@ -1,0 +1,48 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.logo{
+    padding-left: 5px;
+    background-color: white;
+    color: red;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+}
+.header{
+    padding-left: 5px;
+    padding-top: 10px;
+    background-color: red;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    line-height: 40px;
+}
+.entity{
+    text-align: center;
+    margin-top: 35px;
+    font-family: Georgia, 'Times New Roman', Times, serif;   
+}
+.ton{
+    display: flex;
+    margin-top: 25px;
+    padding-top: 5px;
+    padding-right: 295px;
+    padding-left: 30px;
+    padding-bottom: 15px;
+}
+.pass{
+    display: flex;
+    color: rgb(255, 0, 13);
+}
+.empty{
+    border: 2px solid rgb(87, 87, 207);
+    margin-top: 15px;
+}
+.paragraph{
+    justify-content: center;
+    display: flex;
+    /* gap: 130px; */
+    font-size: 19.4px;
+}
